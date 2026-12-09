@@ -1,101 +1,196 @@
-<!-- ═════════════ SIGNAL RUN · HEADER ═════════════ -->
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F17,50:0F2A2E,100:5EEAD4&height=200&section=header&text=SIGNAL%20RUN%20%C2%B7%20%40SRIPAVANTEJB&fontSize=34&fontColor=FFFFFF&fontAlignY=38&animation=twinkling&desc=Level%202026%20%C2%B7%2068%20repositories%20%C2%B7%20Hyderabad&descSize=15&descAlignY=60&descColor=FACC15" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=700&color=5EEAD4&center=true&vCenter=true&multiline=false&repeat=true&width=720&height=40&lines=AI+ML+%7C+SDE+Intern+%40+NxtWave;Co-Founder+%40+Editco+Media+%F0%9F%9A%80;President+%C2%B7+Media+Council+NIAT;OpenAI+x+NxtWave+Buildathon+Finalist;Working+on+dsa-streak+right+now..." />
-</p>
+<a href="https://github.com/sripavantejb">
+  <img width="100%" alt="Signal Run · the ship flies Sri Pavan Tej's real contribution grid"
+    src="https://www.gitskins.com/api/section/heatmap?username=sripavantejb&theme=github-dark&mode=dark&style=jet" />
+</a>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/sripavantejbalam/"><img src="https://img.shields.io/badge/LinkedIn-0B0F17?style=for-the-badge&logo=linkedin&logoColor=5EEAD4" /></a>
-  <a href="https://x.com/sripavantejb"><img src="https://img.shields.io/badge/X-0B0F17?style=for-the-badge&logo=x&logoColor=5EEAD4" /></a>
-  <a href="https://www.instagram.com/yours.tej"><img src="https://img.shields.io/badge/Instagram-0B0F17?style=for-the-badge&logo=instagram&logoColor=5EEAD4" /></a>
-  <a href="https://pinterest.com/sripavantejb"><img src="https://img.shields.io/badge/Pinterest-0B0F17?style=for-the-badge&logo=pinterest&logoColor=5EEAD4" /></a>
-  <a href="https://www.editcomedia.com/"><img src="https://img.shields.io/badge/Editco%20Media-0B0F17?style=for-the-badge&logo=firefoxbrowser&logoColor=FACC15" /></a>
-  <a href="mailto:sripavantejb@gmail.com"><img src="https://img.shields.io/badge/Email-0B0F17?style=for-the-badge&logo=gmail&logoColor=5EEAD4" /></a>
-</p>
+<sub>The level is my real contribution grid; the ship eats every busy day.</sub>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sripavantejb&label=PILOTS%20SPOTTED&color=5EEAD4&style=flat-square" />
-</p>
+<br/><br/>
 
----
+<a href="https://sripavantejb.editcomedia.com/">
+  <img width="100%" alt="Pilot · Sri Pavan Tej Balam · SDE Intern @ NxtWave · Co-Founder @ Editco Media"
+    src="https://www.gitskins.com/api/section/hero?username=sripavantejb&theme=github-dark&mode=dark" />
+</a>
 
-## `PILOT`
+<br/><br/>
 
-<img align="right" width="140" src="https://github.com/sripavantejb.png" alt="Sri Pavan Tej Balam" />
+<a href="https://sripavantejb.editcomedia.com/"><img src="https://img.shields.io/badge/Portfolio-0B0F17?style=for-the-badge&logo=firefoxbrowser&logoColor=5EEAD4" /></a>
+<a href="https://www.linkedin.com/in/sripavantejbalam/"><img src="https://img.shields.io/badge/LinkedIn-0B0F17?style=for-the-badge&logo=linkedin&logoColor=5EEAD4" /></a>
+<a href="https://leetcode.com/sripavantejb"><img src="https://img.shields.io/badge/LeetCode-0B0F17?style=for-the-badge&logo=leetcode&logoColor=FACC15" /></a>
+<a href="https://www.npmjs.com/~sripavantejb"><img src="https://img.shields.io/badge/npm-0B0F17?style=for-the-badge&logo=npm&logoColor=F472B6" /></a>
+<a href="https://www.youtube.com/@wassuptej"><img src="https://img.shields.io/badge/YouTube-0B0F17?style=for-the-badge&logo=youtube&logoColor=F472B6" /></a>
+<a href="https://www.instagram.com/yours.tej/"><img src="https://img.shields.io/badge/Instagram-0B0F17?style=for-the-badge&logo=instagram&logoColor=F472B6" /></a>
+<a href="https://x.com/sripavantejb"><img src="https://img.shields.io/badge/X-0B0F17?style=for-the-badge&logo=x&logoColor=5EEAD4" /></a>
+<a href="mailto:sripavantejb@gmail.com"><img src="https://img.shields.io/badge/Hire%20me-0B0F17?style=for-the-badge&logo=gmail&logoColor=FACC15" /></a>
+<a href="https://sripavantejb.editcomedia.com/api/resume"><img src="https://img.shields.io/badge/Download%20CV-5EEAD4?style=for-the-badge&logo=readdotcv&logoColor=0B0F17" /></a>
 
-### Sri Pavan Tej Balam
+<br/><br/>
 
-**AI ML | SDE Intern [@NxtWave](https://github.com/nxtwave) | Co-Founder at [Editco Media](https://www.editcomedia.com/)**
+<img width="100%" alt="Headline wins"
+  src="https://www.gitskins.com/api/section/highlights?username=sripavantejb&theme=github-dark&mode=dark&items=Winner::MLH%20Hacktoberfest%202026%20%C2%B7%20Gitora%7C1st%20Place::BRAVE%20Startup%20Programme%20%C2%B7%20Editco%20Media%7CGRIT%20Award::Open%20Source%20Contribution%7CFinalist::OpenAI%20x%20NxtWave%20Buildathon" />
 
-Computer Science student specialising in **Data Science & Machine Learning**, with hands-on experience in the **MERN stack, Python and scalable web applications**, and multiple live projects deployed.
+</div>
 
-- 🎖️ President, **Media Council NIAT**
-- 🏁 **OpenAI × NxtWave Buildathon Finalist**
-- 📣 **5,000+ followers** on LinkedIn, sharing tech, development and continuous learning
-- 🏆 Achievements: **Pull Shark · YOLO · Pair Extraordinaire**
-- 🛰️ Currently flying: **dsa-streak**
+<br/>
 
-<sub>📍 hyderabad · 68 repositories · bridging creativity and engineering</sub>
+## `PILOT LOG`
 
-<br clear="right"/>
+I'm **Sri Pavan Tej Balam** (Tej), a full-stack developer and AI product builder from **Hyderabad**. I like taking messy problems, figuring out how they work, and turning them into products people actually use.
 
----
+- 🧑‍💻 **SDE Intern @ [NxtWave](https://github.com/nxtwave)**, Computer Science (Data Science & ML) at NIAT
+- 🚀 **Co-Founder @ [Editco Media](https://www.editcomedia.com/)**, a creative agency and digital-product studio that has driven **₹15,57,800+ in agency revenue**
+- 🎖️ **Elected President, Media Council NIAT**, leading campus media for 1.5+ years
+- 📣 **5,000+ followers** on LinkedIn, learning in public
+- 🔭 Currently building **AI · SaaS · Automation · Developer tools**
+- 🌱 Currently exploring **Open Source · System Design · AI Engineering**
+- 💼 Open to **SDE roles, internships and collaborations**
 
-## `MISSIONS · BY STARS`
+<br/>
 
-<p align="center">
-  <a href="https://github.com/npm/documentation"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=npm&repo=documentation&bg_color=0B0F17&title_color=5EEAD4&text_color=C9D1D9&icon_color=FACC15&border_color=1F2937" /></a>
-  <a href="https://github.com/sripavantejb/npm-package-doctor"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=sripavantejb&repo=npm-package-doctor&bg_color=0B0F17&title_color=5EEAD4&text_color=C9D1D9&icon_color=FACC15&border_color=1F2937" /></a>
-  <a href="https://github.com/sripavantejb/gitora"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=sripavantejb&repo=gitora&bg_color=0B0F17&title_color=5EEAD4&text_color=C9D1D9&icon_color=FACC15&border_color=1F2937" /></a>
-  <a href="https://github.com/sripavantejb/dsa-streak"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=sripavantejb&repo=dsa-streak&bg_color=0B0F17&title_color=5EEAD4&text_color=C9D1D9&icon_color=FACC15&border_color=1F2937" /></a>
-  <a href="https://github.com/sripavantejb/Present-Trip-Frontend"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=sripavantejb&repo=Present-Trip-Frontend&bg_color=0B0F17&title_color=5EEAD4&text_color=C9D1D9&icon_color=FACC15&border_color=1F2937" /></a>
-  <a href="https://github.com/sripavantejb/Call-Matrix-Backend-"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=sripavantejb&repo=Call-Matrix-Backend-&bg_color=0B0F17&title_color=5EEAD4&text_color=C9D1D9&icon_color=FACC15&border_color=1F2937" /></a>
-</p>
+## `FLIGHT HISTORY` (experience)
 
----
+| | Role | Organisation | Period |
+|:-:|---|---|---|
+| 01 | **Software Engineer (SDE Intern)** | NxtWave · On-site | Dec 2025 – Present |
+| 02 | **Co-Founder** | Editco Media · Hybrid | Jun 2025 – Present |
+| 03 | **President (Elected)** | Media Council, NIAT · On-site | Mar 2025 – Present |
+
+- **NxtWave:** contributing to production software projects in a fast-paced engineering team (Python, Data Science, MEAN stack).
+- **Editco Media:** web development, client relations, business development and SEO. *Create content that stops the scroll · Inspire a community · Design a brand that feels unforgettable · Strategize a path to unstoppable growth.*
+- **Media Council NIAT:** media coverage, creative direction and workshops across campus events.
+
+<br/>
+
+## `TROPHY ROOM`
+
+| Date | Award | Awarded by | For |
+|---|---|---|---|
+| Oct 2026 | 🏆 **Winner, MLH Hacktoberfest 2026** | MLH × React Hyderabad | Gitora, an open-source repo visualizer |
+| Jul 2026 | 🥇 **1st Place, BRAVE Startup Programme** | NxtWave Institute of Innovation in Advanced Technologies | Editco Media, after a 13-week programme |
+| Jul 2026 | 🎗️ **GRIT Award, Open Source Contribution** | NxtWave / NIAT | npm docs contributions and two published npm packages |
+| — | 🔟 **Top 10 Finalist** | OpenAI × NxtWave × IndiaAI Buildathon | ISMIGS |
+| — | 🏁 **National Finalist** | OpenAI × NxtWave Buildathon | WeA, an AI automation suite |
+
+<br/>
+
+## `MISSIONS` (hackathons)
+
+| Mission | Event | Result | What it does |
+|---|---|---|---|
+| **[Gitora](https://github.com/sripavantejb/gitora)** | MLH Hacktoberfest 2026, React Hyderabad | 🏆 Winner | Paste a repo URL and get an interactive flowchart of its entities, relationships and structure. Built with Hafsa Rumaiza and Supritha. React · JavaScript · GitHub API |
+| **ISMIGS** | OpenAI × NxtWave × IndiaAI Buildathon | 🔟 Top 10 | India State Macro Intelligence & Governance System: macroeconomic, agricultural, energy and industrial data turned into decisions for state governance |
+| **WeA** | OpenAI × NxtWave Buildathon | 🏁 National Finalist | n8n + AI automation for freelancers and agencies: outreach on Email and WhatsApp, invoicing, agent management, AI images and video |
+| **AI Crop Doctor** | Build for Telangana Hackathon (Jun 2025) | Prototype | Voice-first Telugu AI assistant for farmers: crop disease detection, weather, analytics, expert calls, loan estimation. React · Node · Supabase · Firebase · AWS S3 · Hugging Face |
+| **HackWithHyderabad 3.0** | Hack With India × Devnovate, Microsoft Office Hyderabad (Oct 2026) | Participant | An 8-hour build sprint |
+
+<br/>
+
+## `TRANSMISSIONS` (featured in)
+
+**BuildTrack**, an AI-powered construction cost-intelligence platform I worked on, was recognised at **TakeOver 2026**, won an international industry trip, and was covered by:
+
+[Deccan Chronicle](https://www.deccanchronicle.com/technology/in-other-news/niat-students-ai-construction-platform-wins-international-industry-trip-1971956) · [Construction World](https://www.constructionworld.in/latest-construction-news/real-estate-news/niat-students-develop-ai-platform-for-construction-sector/94641) · [City Air News](https://www.cityairnews.com/content/ai-construction-platform-developed-by-niat-students-wins-heart-of-mivi-and-sids-farm-founders-wins-international-industry-trip-to-learn) · [The Financial Express](https://www.financialexpress.com/jobs-career/education-more-than-jobs-how-indias-gen-z-is-powering-the-next-wave-of-tech-innovation-3894638/) · Dailyhunt
+
+<br/>
+
+## `OPEN SOURCE`
+
+- 📘 **[npm/documentation](https://github.com/npm/documentation):** contributed to the docs for the npm registry, website and CLI
+- 🧩 **Microsoft VS Code:** investigated real issues and joined maintainer discussions
+- 📦 Published on npm:
+  - [`npm-package-doctor`](https://www.npmjs.com/package/npm-package-doctor): npm dependency health, security and maintainability reports
+  - [`@sripavantejb/vibeshield`](https://www.npmjs.com/package/@sripavantejb/vibeshield): pre-deployment security checks for AI-built and vibe-coded Node.js apps
+
+<div align="center">
+  <img width="100%" alt="Missions by stars: pinned projects"
+    src="https://www.gitskins.com/api/section/projects?username=sripavantejb&theme=github-dark&mode=dark" />
+</div>
+
+<br/>
+
+## `SELECTED WORK`
+
+| | Project | Type | Built for | Highlights |
+|:-:|---|---|---|---|
+| 01 | [**Agency ERP**](https://sripavantejb.editcomedia.com/projects/agency-erp) | SaaS · ERP | Editco Media | Business & revenue dashboard, CRM and client management |
+| 02 | [**Hazel India**](https://sripavantejb.editcomedia.com/projects/hazel-india) | Web · Facility Mgmt | Editco Media | Soft and technical IFM services in one site |
+| 03 | [**Spark**](https://sripavantejb.editcomedia.com/projects/spark) | Analytics · UGC Rankings | NxtWave · Editco Media | Continuous Instagram collection, end-to-end creator analytics |
+| 04 | [**Cubic PMS**](https://sripavantejb.editcomedia.com/projects/cubic-pms) | SaaS · Interior Design ERP | Editco Media | Tasks, boards, drawings and BOQs in one place |
+| 05 | [**GitDiagram**](https://sripavantejb.editcomedia.com/projects/gitdiagram) | Developer Tools | Open source | Repo URL in, architecture diagram out |
+| 06 | [**Editco Media**](https://sripavantejb.editcomedia.com/projects/editco-media) | Web · Agency | Editco Media | AI calling, lead tracking and the agency website |
+| 07 | [**Dentin Oral Experts**](https://sripavantejb.editcomedia.com/projects/dentin-oral-experts) | Web · Booking · SEO | Editco Media | Cal.com booking synced to Google Calendar |
+| 08 | [**Head of Placements**](https://sripavantejb.editcomedia.com/projects/head-of-placements) | Automation · Jobs | Editco Media | Fresh roles from job APIs, auto-applied for the team |
+| 09 | [**GuideXpert**](https://sripavantejb.editcomedia.com/projects/guidexpert) | EdTech | GuideXpert | Rank, college, branch and exam predictors, fit tests |
+
+<br/>
+
+## `CREW` (leadership & community)
+
+- 🎬 **Master Video Editing Workshop 2025:** event lead, with YouTuber and IIT Kharagpur alumnus Tharun Naik
+- ✂️ **Edit Era:** a three-part hands-on video editing workshop series
+- 🎤 **Tharun Speaks:** ran the full media operation, from planning and crew to photo, video and post-event coverage
+- 📺 **[What's Inside NIAT](https://www.youtube.com/@wassuptej):** founded and ran a campus YouTube channel
+- 📸 2+ years of campus event coverage: Starlit, Ugadi, Onam, the Gen AI Hackathon, 100 Days in NIAT and cross-club events
+
+<br/>
 
 ## `POWER-UPS`
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sripavantejb&layout=compact&langs_count=8&hide=html&bg_color=0B0F17&title_color=5EEAD4&text_color=C9D1D9&border_color=1F2937&custom_title=Power-ups" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=sripavantejb&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&bg_color=0B0F17&title_color=5EEAD4&text_color=C9D1D9&icon_color=FACC15&ring_color=5EEAD4&border_color=1F2937&custom_title=Hi-score" />
-</p>
-
-<details>
-<summary><b>Full loadout</b> (tech stack)</summary>
-<br/>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,ts,js,html,css,c,cpp,react,nextjs,nodejs,express,flask,redux,tailwind,vue,flutter,threejs&theme=dark&perline=9" />
+<div align="center">
+  <img width="100%" alt="Power-ups: language stack"
+    src="https://www.gitskins.com/api/section/stack?username=sripavantejb&theme=github-dark&mode=dark" />
   <br/><br/>
-  <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,sqlite,supabase,firebase,aws,azure,gcp,vercel,nginx,git,github,postman,figma,wordpress,opencv,webpack&theme=dark&perline=9" />
-</p>
-</details>
+  <img src="https://skillicons.dev/icons?i=cpp,py,js,ts,react,nodejs,express,nextjs,html,css,bootstrap,tailwind&theme=dark&perline=12" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=mongodb,prisma,supabase,firebase,aws,netlify,vercel,figma,ps,git,github,postman&theme=dark&perline=12" />
+</div>
 
----
+| Area | Loadout |
+|---|---|
+| **Languages & frameworks** | C++, Python, JavaScript, TypeScript, React.js, Node.js, MERN stack, HTML, CSS, Bootstrap |
+| **Tools & platforms** | MongoDB, Prisma ORM, Supabase, Netlify, Vercel, Cursor, Figma, Framer, Wix Studio, n8n |
+| **Design & media** | Graphic design, UI/UX, Canva, Adobe Photoshop, DaVinci Resolve, video editing |
+| **Growth & strategy** | SEO, content strategy, Google Ads, Meta Ads, business development, client relations |
+| **Leadership** | Team leadership, management, team building, communication |
+
+<br/>
+
+## `TRAINING` (education & certifications)
+
+| Period | Institution | Programme |
+|---|---|---|
+| 2024 – 2028 | **NxtWave Institute of Advanced Technologies (NIAT)** | Computer Science, Data Science & ML specialisation |
+| 2024 – 2028 | **Chaitanya Deemed to be University** | B.Tech |
+| 2022 – 2024 | Sri Viswa IIT and Medical Academy | Intermediate · Grade A |
+| 2011 – 2021 | Sri Chaitanya Olympiad School | Primary & Secondary · Grade A |
+
+🎓 **Certifications:** Frontend Developer (React), HackerRank, Sep 2025 · Python, HackerRank, Sep 2025 · Hackoverflow 9.0 participation, Unstop, Oct 2025 · Graphic Designing, Canva, Jun 2025
+
+<br/>
 
 ## `FLIGHT LOG · LIVE`
 
-<p align="center">
-  <img width="100%" src="https://streak-stats.demolab.com?user=sripavantejb&theme=dark&background=0B0F17&border=1F2937&ring=5EEAD4&fire=FACC15&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=5EEAD4&sideLabels=8B949E&dates=6E7681&stroke=1F2937" />
-</p>
+<div align="center">
+  <img width="100%" alt="Flight log: live GitHub stats"
+    src="https://www.gitskins.com/api/section/stats?username=sripavantejb&theme=github-dark&mode=dark" />
+  <br/><br/>
+  <img width="100%" alt="System scan"
+    src="https://www.gitskins.com/api/section/system-scan?username=sripavantejb&theme=github-dark&mode=dark" />
+  <br/><br/>
+  <img width="100%" alt="Achievements: Pull Shark, YOLO, Pair Extraordinaire"
+    src="https://www.gitskins.com/api/section/highlights?username=sripavantejb&theme=github-dark&mode=dark&items=Pull%20Shark::Merged%20pull%20requests%7CYOLO::Merged%20without%20review%7CPair%20Extraordinaire::Co-authored%20commits" />
+</div>
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sripavantejb&bg_color=0B0F17&color=C9D1D9&line=39D353&point=FACC15&area=true&area_color=39D353&hide_border=true&title_color=5EEAD4&custom_title=Flight%20log%20%C2%B7%20daily%20contributions" />
-</p>
+<br/>
 
----
+<div align="center">
 
-<p align="center">
-  <a href="https://github.com/sripavantejb">GitHub</a> ·
-  <a href="https://www.editcomedia.com/">Website</a> ·
-  <a href="https://www.linkedin.com/in/sripavantejbalam/">LinkedIn</a>
-  <br/>
-  <sub>Signal Run · flown by Sri Pavan Tej · Hyderabad</sub>
-</p>
+**Have a problem worth building?** Open to SDE roles, internships, collaborations and ambitious ideas.
 
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:5EEAD4,50:0F2A2E,100:0B0F17&height=110&section=footer&animation=twinkling" />
-</p>
+[Let's talk](mailto:sripavantejb@gmail.com) · [Portfolio](https://sripavantejb.editcomedia.com/) · [LinkedIn](https://www.linkedin.com/in/sripavantejbalam/) · [Editco Media](https://www.editcomedia.com/) · [LeetCode](https://leetcode.com/sripavantejb) · [npm](https://www.npmjs.com/~sripavantejb)
+
+<sub>Signal Run · made with <a href="https://www.gitskins.com">GitSkins</a> · Sri Pavan Tej Balam · Hyderabad · 2026</sub>
+
+</div>
