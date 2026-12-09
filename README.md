@@ -1,110 +1,217 @@
-<div align="center">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420">
+  <defs>
+    <rect id="e" width="13" height="13" rx="3" fill="#121826"/>
+    <rect id="n" width="13" height="13" rx="3" fill="#1e2638"/>
+    <rect id="g1" width="13" height="13" rx="3" fill="#0e4429"/>
+    <rect id="g2" width="13" height="13" rx="3" fill="#006d32"/>
+    <rect id="g3" width="13" height="13" rx="3" fill="#26a641"/>
+    <rect id="g4" width="13" height="13" rx="3" fill="#39d353"/>
+    <pattern id="grid" x="32" y="78" width="16" height="16" patternUnits="userSpaceOnUse">
+      <use href="#e"/>
+    </pattern>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0f1a"/>
+      <stop offset="1" stop-color="#05070d"/>
+    </linearGradient>
+    <linearGradient id="hull" x1="0" x2="1">
+      <stop offset="0" stop-color="#7c3aed"/>
+      <stop offset="1" stop-color="#c026d3"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+      .sans{font-family:Inter,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+      .lbl{font-size:11px;fill:#8b949e;letter-spacing:2px}
+      .val{font-size:24px;font-weight:800;fill:#ffffff}
+      .box{fill:#0b111c;stroke:#1f2937}
+      .pt{font-size:13px;fill:#e6edf3}
+    </style>
+  </defs>
 
-<a href="https://sripavantejb.editcomedia.com/">
-  <img width="100%" alt="Sri Pavan Tej Balam" src="https://www.gitskins.com/api/section/hero?username=sripavantejb&theme=github-dark&mode=dark" />
-</a>
+  <rect width="880" height="420" rx="18" fill="url(#bg)"/>
+  <rect x="0.5" y="0.5" width="879" height="419" rx="18" fill="none" stroke="#1f2937"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=2800&pause=900&color=79C0FF&center=true&vCenter=true&width=760&height=48&lines=Full-stack+%26+AI+product+builder;SDE+Intern+%40+NxtWave;Co-Founder+%40+Editco+Media;Winner+%E2%80%94+MLH+Hacktoberfest+2026" alt="Typing tagline" />
+  <text x="32" y="44" class="mono" font-size="13" fill="#22d3ee" letter-spacing="3">SIGNAL RUN · @SRIPAVANTEJB</text>
+  <text x="848" y="44" class="mono" font-size="13" fill="#facc15" letter-spacing="1" text-anchor="end">HI-SCORE 2,749
+    <animate attributeName="opacity" values="1;0.5;1" dur="2s" repeatCount="indefinite"/>
+  </text>
 
-<a href="https://sripavantejb.editcomedia.com/"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=79C0FF" /></a>
-<a href="https://www.linkedin.com/in/sripavantejbalam/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=79C0FF" /></a>
-<a href="https://leetcode.com/sripavantejb"><img src="https://img.shields.io/badge/LeetCode-0D1117?style=for-the-badge&logo=leetcode&logoColor=79C0FF" /></a>
-<a href="https://www.npmjs.com/~sripavantejb"><img src="https://img.shields.io/badge/npm-0D1117?style=for-the-badge&logo=npm&logoColor=79C0FF" /></a>
-<a href="mailto:sripavantejb@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=79C0FF" /></a>
-<a href="https://sripavantejb.editcomedia.com/api/resume"><img src="https://img.shields.io/badge/Resume-79C0FF?style=for-the-badge&logo=readdotcv&logoColor=0D1117" /></a>
+  <!-- contribution grid -->
+  <rect x="32" y="78" width="832" height="112" fill="url(#grid)"/>
+  <g>
+    <use href="#n" x="48" y="94"/><use href="#n" x="64" y="94"/><use href="#n" x="80" y="78"/><use href="#n" x="96" y="110"/>
+    <use href="#n" x="144" y="142"/><use href="#n" x="160" y="158"/><use href="#n" x="208" y="78"/><use href="#n" x="224" y="174"/>
+    <use href="#n" x="240" y="126"/><use href="#n" x="272" y="94"/><use href="#n" x="352" y="110"/><use href="#n" x="384" y="158"/>
+    <use href="#n" x="400" y="78"/><use href="#n" x="448" y="174"/><use href="#n" x="480" y="94"/><use href="#n" x="528" y="142"/>
+    <use href="#n" x="544" y="78"/><use href="#n" x="576" y="110"/><use href="#n" x="592" y="126"/><use href="#n" x="624" y="158"/>
+    <use href="#n" x="656" y="94"/><use href="#n" x="704" y="174"/><use href="#n" x="720" y="126"/><use href="#n" x="736" y="78"/>
+    <use href="#n" x="768" y="142"/><use href="#n" x="800" y="110"/><use href="#n" x="832" y="94"/><use href="#n" x="848" y="158"/>
 
-</div>
+    <use href="#g1" x="64" y="158"/><use href="#g1" x="96" y="174"/><use href="#g1" x="128" y="94"/><use href="#g1" x="192" y="174"/>
+    <use href="#g1" x="288" y="142"/><use href="#g1" x="368" y="78"/><use href="#g1" x="464" y="110"/><use href="#g1" x="560" y="174"/>
+    <use href="#g1" x="640" y="78"/><use href="#g1" x="672" y="142"/><use href="#g1" x="752" y="94"/><use href="#g1" x="816" y="174"/>
+    <use href="#g2" x="176" y="94"/><use href="#g2" x="336" y="94"/><use href="#g2" x="496" y="158"/><use href="#g2" x="608" y="94"/>
+    <use href="#g2" x="688" y="110"/><use href="#g2" x="848" y="78"/>
+    <use href="#g3" x="144" y="78"/><use href="#g3" x="416" y="142"/><use href="#g3" x="624" y="94"/>
 
-<br/>
+    <!-- streak tower -->
+    <use href="#g2" x="304" y="94"/><use href="#g3" x="304" y="110"/><use href="#g2" x="304" y="142"/><use href="#g2" x="304" y="174"/>
+    <use href="#g4" x="320" y="78"/><use href="#g3" x="320" y="94"/><use href="#g3" x="320" y="110"/>
+    <use href="#g3" x="320" y="142"/><use href="#g4" x="320" y="158"/><use href="#g3" x="320" y="174"/>
+  </g>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+  <!-- busy days on the flight path: flash, burst, eaten -->
+  <g>
+    <rect x="112" y="126" width="13" height="13" rx="3" fill="#26a641">
+      <animate attributeName="fill" values="#26a641;#26a641;#facc15;#facc15" keyTimes="0;0.158;0.164;1" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.164;0.172;1" dur="12s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="118.5" cy="132.5" r="0" fill="none" stroke="#facc15" stroke-width="2">
+      <animate attributeName="r" values="0;0;14;14" keyTimes="0;0.164;0.194;1" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.164;0.168;0.194;1" dur="12s" repeatCount="indefinite"/>
+    </circle>
 
-#### Now
+    <rect x="176" y="126" width="13" height="13" rx="3" fill="#39d353">
+      <animate attributeName="fill" values="#39d353;#39d353;#facc15;#facc15" keyTimes="0;0.222;0.228;1" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.228;0.236;1" dur="12s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="182.5" cy="132.5" r="0" fill="none" stroke="#facc15" stroke-width="2">
+      <animate attributeName="r" values="0;0;14;14" keyTimes="0;0.228;0.258;1" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.228;0.232;0.258;1" dur="12s" repeatCount="indefinite"/>
+    </circle>
 
-**SDE Intern** · NxtWave<br/>
-<sub>Dec 2025 – Present · Hyderabad</sub>
+    <rect x="256" y="126" width="13" height="13" rx="3" fill="#006d32">
+      <animate attributeName="fill" values="#006d32;#006d32;#facc15;#facc15" keyTimes="0;0.302;0.308;1" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.308;0.316;1" dur="12s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="262.5" cy="132.5" r="0" fill="none" stroke="#facc15" stroke-width="2">
+      <animate attributeName="r" values="0;0;14;14" keyTimes="0;0.308;0.338;1" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.308;0.312;0.338;1" dur="12s" repeatCount="indefinite"/>
+    </circle>
 
-**Co-Founder** · [Editco Media](https://www.editcomedia.com/)<br/>
-<sub>Jun 2025 – Present · ₹15.5L+ agency revenue</sub>
+    <rect x="320" y="126" width="13" height="13" rx="3" fill="#39d353">
+      <animate attributeName="fill" values="#39d353;#39d353;#facc15;#facc15" keyTimes="0;0.366;0.372;1" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.372;0.380;1" dur="12s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="326.5" cy="132.5" r="0" fill="none" stroke="#facc15" stroke-width="2">
+      <animate attributeName="r" values="0;0;14;14" keyTimes="0;0.372;0.402;1" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.372;0.376;0.402;1" dur="12s" repeatCount="indefinite"/>
+    </circle>
 
-**President** · Media Council, NIAT<br/>
-<sub>Mar 2025 – Present · Elected</sub>
+    <rect x="432" y="126" width="13" height="13" rx="3" fill="#26a641">
+      <animate attributeName="fill" values="#26a641;#26a641;#facc15;#facc15" keyTimes="0;0.478;0.484;1" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.484;0.492;1" dur="12s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="438.5" cy="132.5" r="0" fill="none" stroke="#facc15" stroke-width="2">
+      <animate attributeName="r" values="0;0;14;14" keyTimes="0;0.484;0.514;1" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.484;0.488;0.514;1" dur="12s" repeatCount="indefinite"/>
+    </circle>
 
-**B.Tech CS** · Data Science & ML<br/>
-<sub>NIAT × Chaitanya University · 2024 – 2028</sub>
+    <rect x="512" y="126" width="13" height="13" rx="3" fill="#0e4429">
+      <animate attributeName="fill" values="#0e4429;#0e4429;#facc15;#facc15" keyTimes="0;0.558;0.564;1" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.564;0.572;1" dur="12s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="518.5" cy="132.5" r="0" fill="none" stroke="#facc15" stroke-width="2">
+      <animate attributeName="r" values="0;0;14;14" keyTimes="0;0.564;0.594;1" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.564;0.568;0.594;1" dur="12s" repeatCount="indefinite"/>
+    </circle>
 
-</td>
-<td width="50%" valign="top">
+    <rect x="608" y="126" width="13" height="13" rx="3" fill="#39d353">
+      <animate attributeName="fill" values="#39d353;#39d353;#facc15;#facc15" keyTimes="0;0.654;0.660;1" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.660;0.668;1" dur="12s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="614.5" cy="132.5" r="0" fill="none" stroke="#facc15" stroke-width="2">
+      <animate attributeName="r" values="0;0;14;14" keyTimes="0;0.660;0.690;1" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.660;0.664;0.690;1" dur="12s" repeatCount="indefinite"/>
+    </circle>
 
-#### Recognition
+    <rect x="688" y="126" width="13" height="13" rx="3" fill="#26a641">
+      <animate attributeName="fill" values="#26a641;#26a641;#facc15;#facc15" keyTimes="0;0.734;0.740;1" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.740;0.748;1" dur="12s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="694.5" cy="132.5" r="0" fill="none" stroke="#facc15" stroke-width="2">
+      <animate attributeName="r" values="0;0;14;14" keyTimes="0;0.740;0.770;1" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.740;0.744;0.770;1" dur="12s" repeatCount="indefinite"/>
+    </circle>
 
-**Winner** · MLH Hacktoberfest 2026<br/>
-<sub>Gitora · React Hyderabad</sub>
+    <rect x="784" y="126" width="13" height="13" rx="3" fill="#006d32">
+      <animate attributeName="fill" values="#006d32;#006d32;#facc15;#facc15" keyTimes="0;0.830;0.836;1" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.836;0.844;1" dur="12s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="790.5" cy="132.5" r="0" fill="none" stroke="#facc15" stroke-width="2">
+      <animate attributeName="r" values="0;0;14;14" keyTimes="0;0.836;0.866;1" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.836;0.840;0.866;1" dur="12s" repeatCount="indefinite"/>
+    </circle>
+  </g>
 
-**1st Place** · BRAVE Startup Programme<br/>
-<sub>Editco Media · NIAT</sub>
+  <!-- ship -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="-60 0;940 0" dur="12s" repeatCount="indefinite"/>
+    <circle cx="0" cy="132.5" r="26" fill="url(#glow)"/>
+    <g stroke="#22d3ee" stroke-width="3" stroke-linecap="round">
+      <line x1="-52" y1="128" x2="-26" y2="128">
+        <animate attributeName="x1" values="-52;-44;-56;-48;-52" dur="0.35s" repeatCount="indefinite"/>
+      </line>
+      <line x1="-46" y1="137" x2="-26" y2="137" stroke-opacity="0.7">
+        <animate attributeName="x1" values="-46;-54;-42;-50;-46" dur="0.3s" repeatCount="indefinite"/>
+      </line>
+    </g>
+    <path d="M-24 132.5 L-8 120 L-8 145 Z" fill="url(#hull)"/>
+    <circle cx="0" cy="132.5" r="13" fill="#0b111c" stroke="#22d3ee" stroke-width="2.5"/>
+    <text x="0" y="137" class="sans" font-size="11" font-weight="800" fill="#22d3ee" text-anchor="middle">SP</text>
+    <path d="M17 132.5 l4 -3 l4 3 l-4 3 Z" fill="#f472b6">
+      <animate attributeName="opacity" values="1;0.2;1" dur="0.6s" repeatCount="indefinite"/>
+    </path>
+  </g>
 
-**GRIT Award** · Open Source Contribution<br/>
-<sub>npm docs + 2 published packages</sub>
+  <!-- stats -->
+  <g>
+    <rect x="32"  y="236" width="195" height="70" rx="12" class="box"/>
+    <text x="48"  y="262" class="mono lbl">LEVEL</text>
+    <text x="48"  y="292" class="sans val">2026</text>
 
-**Top 10 & National Finalist** · OpenAI × NxtWave Buildathons<br/>
-<sub>ISMIGS · WeA</sub>
+    <rect x="238" y="236" width="195" height="70" rx="12" class="box"/>
+    <text x="254" y="262" class="mono lbl">CONTRIBUTIONS</text>
+    <text x="254" y="292" class="sans val">2,749</text>
 
-</td>
-</tr>
-</table>
+    <rect x="444" y="236" width="195" height="70" rx="12" class="box"/>
+    <text x="460" y="262" class="mono lbl">REPOSITORIES</text>
+    <text x="460" y="292" class="sans val">94</text>
 
-<br/>
+    <rect x="650" y="236" width="198" height="70" rx="12" class="box"/>
+    <text x="666" y="262" class="mono lbl">TOTAL STARS</text>
+    <text x="666" y="292" class="sans val">8</text>
+  </g>
 
-<h3 align="center">Featured work</h3>
+  <!-- power-ups -->
+  <text x="32" y="347" class="mono" font-size="12" fill="#8b949e" letter-spacing="1">POWER-UPS</text>
+  <g>
+    <rect x="120" y="326" width="156" height="32" rx="12" fill="#0b1626" stroke="#2b4a6b"/>
+    <rect x="132" y="333" width="18" height="18" rx="4" fill="#3572a5"/>
+    <text x="141" y="346" class="sans" font-size="9" font-weight="800" fill="#ffd43b" text-anchor="middle">Py</text>
+    <text x="158" y="347" class="mono pt">Python</text>
 
-<div align="center">
-  <a href="https://github.com/sripavantejb/gitora"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=sripavantejb&repo=gitora&bg_color=0D1117&title_color=79C0FF&text_color=C9D1D9&icon_color=79C0FF&border_color=30363D&border_radius=10&description_lines_count=2" /></a>
-  <a href="https://github.com/sripavantejb/npm-package-doctor"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=sripavantejb&repo=npm-package-doctor&bg_color=0D1117&title_color=79C0FF&text_color=C9D1D9&icon_color=79C0FF&border_color=30363D&border_radius=10&description_lines_count=2" /></a>
-  <a href="https://github.com/npm/documentation"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=npm&repo=documentation&bg_color=0D1117&title_color=79C0FF&text_color=C9D1D9&icon_color=79C0FF&border_color=30363D&border_radius=10&description_lines_count=2" /></a>
-  <a href="https://github.com/sripavantejb/dsa-streak"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=sripavantejb&repo=dsa-streak&bg_color=0D1117&title_color=79C0FF&text_color=C9D1D9&icon_color=79C0FF&border_color=30363D&border_radius=10&description_lines_count=2" /></a>
-</div>
+    <rect x="288" y="326" width="156" height="32" rx="12" fill="#0b1626" stroke="#2b4a6b"/>
+    <rect x="300" y="333" width="18" height="18" rx="3" fill="#3178c6"/>
+    <text x="309" y="346" class="sans" font-size="9" font-weight="800" fill="#ffffff" text-anchor="middle">TS</text>
+    <text x="326" y="347" class="mono pt">TypeScript</text>
 
-<p align="center">
-  <sub>
-    Client & product work:
-    <a href="https://sripavantejb.editcomedia.com/projects/agency-erp">Agency ERP</a> ·
-    <a href="https://sripavantejb.editcomedia.com/projects/spark">Spark</a> ·
-    <a href="https://sripavantejb.editcomedia.com/projects/cubic-pms">Cubic PMS</a> ·
-    <a href="https://sripavantejb.editcomedia.com/projects/gitdiagram">GitDiagram</a> ·
-    <a href="https://sripavantejb.editcomedia.com/projects/guidexpert">GuideXpert</a>
-    <br/>
-    Featured in
-    <a href="https://www.deccanchronicle.com/technology/in-other-news/niat-students-ai-construction-platform-wins-international-industry-trip-1971956">Deccan Chronicle</a> ·
-    <a href="https://www.financialexpress.com/jobs-career/education-more-than-jobs-how-indias-gen-z-is-powering-the-next-wave-of-tech-innovation-3894638/">The Financial Express</a> ·
-    <a href="https://www.constructionworld.in/latest-construction-news/real-estate-news/niat-students-develop-ai-platform-for-construction-sector/94641">Construction World</a>
-  </sub>
-</p>
+    <rect x="456" y="326" width="156" height="32" rx="12" fill="#201d0b" stroke="#facc15">
+      <animate attributeName="stroke-opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="468" y="333" width="18" height="18" rx="3" fill="#f7df1e"/>
+    <text x="477" y="346" class="sans" font-size="9" font-weight="800" fill="#111111" text-anchor="middle">JS</text>
+    <text x="494" y="347" class="mono pt">JavaScript</text>
 
-<br/>
+    <rect x="624" y="326" width="156" height="32" rx="12" fill="#17112a" stroke="#5b4a85"/>
+    <rect x="636" y="333" width="18" height="18" rx="3" fill="#663399"/>
+    <text x="645" y="346" class="sans" font-size="8" font-weight="800" fill="#ffffff" text-anchor="middle">CSS</text>
+    <text x="662" y="347" class="mono pt">CSS</text>
+  </g>
 
-<h3 align="center">Toolkit</h3>
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,py,cpp,react,nextjs,nodejs,express,tailwind&theme=dark" />
-  <br/>
-  <img src="https://skillicons.dev/icons?i=mongodb,prisma,supabase,firebase,aws,vercel,figma,git,github&theme=dark" />
-</div>
-
-<br/>
-
-<h3 align="center">GitHub</h3>
-
-<div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=sripavantejb&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&bg_color=0D1117&title_color=79C0FF&text_color=C9D1D9&icon_color=79C0FF&ring_color=79C0FF&border_color=30363D&border_radius=10" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sripavantejb&layout=compact&langs_count=6&bg_color=0D1117&title_color=79C0FF&text_color=C9D1D9&border_color=30363D&border_radius=10" />
-  <img width="98.5%" src="https://streak-stats.demolab.com?user=sripavantejb&background=0D1117&border=30363D&ring=79C0FF&fire=79C0FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=79C0FF&sideLabels=8B949E&dates=6E7681&stroke=30363D&border_radius=10" />
-</div>
-
-<br/>
-
-<p align="center">
-  <sub>Open to SDE roles, internships & collaborations · <a href="mailto:sripavantejb@gmail.com">sripavantejb@gmail.com</a> · Hyderabad</sub>
-</p>
+  <text x="32" y="398" class="mono" font-size="11" fill="#4b5563">the ship flies my contribution grid and eats every busy day</text>
+  <text x="848" y="398" class="mono" font-size="11" fill="#c9d1d9" text-anchor="end">github.com/sripavantejb</text>
+</svg>
