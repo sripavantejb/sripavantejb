@@ -28,8 +28,7 @@
 
 <br/><br/>
 
-<img width="100%" alt="Headline wins"
-  src="https://www.gitskins.com/api/section/highlights?username=sripavantejb&theme=github-dark&mode=dark&items=Winner::MLH%20Hacktoberfest%202026%20%C2%B7%20Gitora%7C1st%20Place::BRAVE%20Startup%20Programme%20%C2%B7%20Editco%20Media%7CGRIT%20Award::Open%20Source%20Contribution%7CFinalist::OpenAI%20x%20NxtWave%20Buildathon" />
+🏆 **Winner, MLH Hacktoberfest 2026** &nbsp;·&nbsp; 🥇 **1st Place, BRAVE Startup Programme** &nbsp;·&nbsp; 🎗️ **GRIT Award, Open Source** &nbsp;·&nbsp; 🏁 **OpenAI × NxtWave Buildathon Finalist**
 
 </div>
 
@@ -168,19 +167,18 @@ I'm **Sri Pavan Tej Balam** (Tej), a full-stack developer and AI product builder
 
 🎓 **Certifications:** Frontend Developer (React), HackerRank, Sep 2025 · Python, HackerRank, Sep 2025 · Hackoverflow 9.0 participation, Unstop, Oct 2025 · Graphic Designing, Canva, Jun 2025
 
+🏅 **GitHub achievements:** Pull Shark · YOLO · Pair Extraordinaire
+
 <br/>
 
 ## `FLIGHT LOG · LIVE`
 
 <div align="center">
-  <img width="100%" alt="Flight log: live GitHub stats"
-    src="https://www.gitskins.com/api/section/stats?username=sripavantejb&theme=github-dark&mode=dark" />
+  <img width="100%" alt="Current and best streak"
+    src="https://streak-stats.demolab.com?user=sripavantejb&background=0B0F17&border=1F2937&ring=5EEAD4&fire=FACC15&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=5EEAD4&sideLabels=8B949E&dates=6E7681&stroke=1F2937" />
   <br/><br/>
-  <img width="100%" alt="System scan"
-    src="https://www.gitskins.com/api/section/system-scan?username=sripavantejb&theme=github-dark&mode=dark" />
-  <br/><br/>
-  <img width="100%" alt="Achievements: Pull Shark, YOLO, Pair Extraordinaire"
-    src="https://www.gitskins.com/api/section/highlights?username=sripavantejb&theme=github-dark&mode=dark&items=Pull%20Shark::Merged%20pull%20requests%7CYOLO::Merged%20without%20review%7CPair%20Extraordinaire::Co-authored%20commits" />
+  <img width="100%" alt="Contribution activity"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=sripavantejb&bg_color=0B0F17&color=C9D1D9&line=39D353&point=FACC15&area=true&area_color=39D353&hide_border=true&title_color=5EEAD4&custom_title=Flight%20log%20%C2%B7%20daily%20contributions" />
 </div>
 
 <br/>
